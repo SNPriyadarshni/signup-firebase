@@ -1,0 +1,92 @@
+/* Background */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1fd1f9, #0f4c75);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Glass card */
+.auth-card {
+  width: 360px;
+  padding: 32px 28px 26px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+  color: #fff;
+}
+
+/* Title */
+.auth-card h2 {
+  margin-bottom: 22px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+/* Inputs */
+.auth-card input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.35);
+  color: #fff;
+  font-size: 14px;
+}
+
+.auth-card input::placeholder {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.auth-card input:focus {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* Main button */
+.auth-card button[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  margin-top: 6px;
+  border-radius: 16px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth-card button[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+/* Toggle text */
+.auth-toggle {
+  margin-top: 18px;
+  width: 100%;
+  background: none;
+  border: none;
+  color: #e6f6ff;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* Error */
+.auth-error {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #ffd6d6;
+  text-align: center;
+}
